@@ -93,7 +93,7 @@ TAVILY_API_KEY=your-tavily-key
 The installed CLI is available as `research-agent`.
 
 ```bash
-research-agent research "The impact of solid-state batteries on grid storage" \
+research-agent "The impact of solid-state batteries on grid storage" \
   --objective "Compare technical readiness, costs, and deployment barriers" \
   --depth deep \
   --output solid-state-battery-report.md \
@@ -114,7 +114,7 @@ Without an output path, the report is saved to `research-report.md`.
 For a stateful graph workflow with a SQLite checkpoint:
 
 ```bash
-python -m research_agent.graph_cli research \
+python -m research_agent.graph_cli \
   "The impact of solid-state batteries on grid storage" \
   --objective "Compare technical readiness, costs, and deployment barriers" \
   --max-iterations 3 \
